@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-20T10:00:00Z", "src_addr": "192.0.2.10", "dst_addr": "192.0.2.20", "proto": "TCP", "alert": {"signature_id": 2100001, "signature": "Example policy alert (sample only)", "severity": 2}}
+{"timestamp": "2026-12-20T10:02:00Z", "src_addr": "198.51.100.14", "dst_addr": "192.0.2.20", "proto": "UDP", "alert": {"signature_id": 2100002, "signature": "Example unusual traffic alert (sample only)", "severity": 3}}
